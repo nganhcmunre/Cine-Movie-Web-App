@@ -1,0 +1,59 @@
+{
+  "name": "cinema-backend",
+  "version": "1.0.0",
+  "description": "Backend API for CineMax Cinema application",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "test": "jest",
+    "docker:build": "docker build -t cinemax-backend .",
+    "docker:run": "docker run -p 5000:5000 --env-file .env cinemax-backend",
+    "docker:compose": "docker-compose up -d",
+    "docker:logs": "docker-compose logs -f",
+    "docker:stop": "docker-compose down"
+  },
+  "keywords": [
+    "cinema",
+    "movie",
+    "booking",
+    "api",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "CineMax Team",
+  "license": "MIT",
+  "dependencies": {
+    "@clerk/clerk-sdk-node": "^4.13.23",
+    "@inngest/test": "^0.1.8",
+    "axios": "^1.12.2",
+    "bcryptjs": "^2.4.3",
+    "cloudinary": "^1.41.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.6.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "express-validator": "^7.2.1",
+    "helmet": "^7.1.0",
+    "inngest": "^3.44.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.19.0",
+    "mongoose": "^8.0.3",
+    "morgan": "^1.10.0",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^7.0.9",
+    "openai": "^6.2.0",
+    "resend": "^6.1.2",
+    "svix": "^1.76.1",
+    "validator": "^13.11.0"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "nodemon": "^3.0.2",
+    "supertest": "^6.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
